@@ -113,6 +113,98 @@ python3 cleanerplanner_agent.py tools     # list Cotlet.dev tools
 python3 cleanerplanner_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in CleanerPlanner
+
+These are real jobs CleanerPlanner users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in CleanerPlanner account.
+
+### Rounds and worksheets
+
+#### Can AI create tomorrow's worksheet of due jobs in CleanerPlanner and put the jobs in route order?
+
+Yes. In CleanerPlanner you pick Jobs, choose Due and add the jobs to a worksheet. With Cotlet, your agent does this for the round and date you name, orders the jobs and lists addresses that could not be found. Nothing is created until you say yes.
+
+Ask your agent: "Create the CleanerPlanner worksheet of jobs due tomorrow for round 3, put them in route order and list addresses that could not be found."
+
+As an API endpoint: Yes. Save the worksheet step as an endpoint in Cotlet and call it every evening from n8n, Make or Zapier with the round and the date.
+
+#### How do I run Optimise in CleanerPlanner and fix the addresses it cannot find?
+
+Yes. CleanerPlanner's Optimise orders a worksheet by itself, but some addresses cannot be found. With Cotlet, your agent runs Optimise on tomorrow's worksheet, lists the addresses it could not place and proposes a correction for each. Nothing changes until you say yes.
+
+Ask your agent: "Run Optimise on tomorrow's CleanerPlanner worksheet and list the addresses it could not place, with a suggested fix for each."
+
+As an API endpoint: Yes. Save the address check as an endpoint in Cotlet and call it every evening from n8n, Make or a script to get the bad addresses by email.
+
+### Quotes and invoices
+
+#### How do I invoice all my customers in CleanerPlanner after the round without doing each one by hand?
+
+Yes. CleanerPlanner can pre-invoice customers for jobs on a worksheet. With Cotlet, your agent lists the completed jobs on today's worksheet, creates the invoices and emails them. Nothing is sent until you say yes to the list.
+
+Ask your agent: "Pre-invoice all completed jobs on today's CleanerPlanner worksheet and show me the list of invoices before anything is emailed."
+
+As an API endpoint: Yes. Save the invoice run as an endpoint in Cotlet and call it every evening from n8n, Make or Zapier after the round is marked done.
+
+#### Can AI create and email a quote for a new customer in CleanerPlanner?
+
+Yes. With Cotlet, your agent opens Quotes & Invoices in your signed-in CleanerPlanner account, adds the customer, picks services such as exteriors and gutters with your prices and prepares the quote. Nothing is sent until you say yes.
+
+Ask your agent: "Create a CleanerPlanner quote for this new customer for exteriors and gutters with my usual prices. Do not email it yet."
+
+### Payments and texts
+
+#### How do I find GoCardless payments that did not match an invoice in CleanerPlanner?
+
+Yes. CleanerPlanner has a sync for missing GoCardless payments. With Cotlet, your agent reads your Transactions and invoices, lists customers whose Direct Debit was taken but not matched and tells you which ones to sync. Nothing is synced until you say yes.
+
+Ask your agent: "List CleanerPlanner customers whose GoCardless payment was taken but not matched to an invoice, and tell me which to sync."
+
+As an API endpoint: Yes. Save the unmatched payments list as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier to post it to Slack.
+
+#### Can AI send my customers a text from CleanerPlanner the day before we come?
+
+Partly. CleanerPlanner sends texts through its Webex SMS integration, and each text costs credits. With Cotlet, your agent builds tomorrow's list and the text from your template for you to check. Cotlet does not send texts itself. Nothing is sent until you say yes.
+
+Ask your agent: "List tomorrow's CleanerPlanner customers and write the we are coming text from my template for each. Do not send."
+
+As an API endpoint: Yes. Save tomorrow's customer list as an endpoint in Cotlet and call it every afternoon from n8n, Make or Zapier to send the texts through your SMS tool.
+
+### Customers and data
+
+#### How do I get my CleanerPlanner customers into Mailchimp to send a price rise email?
+
+Yes. CleanerPlanner has a Mailchimp export under Integrations. With Cotlet, your agent exports your customers and adds them to your Mailchimp audience, both signed in in your Cloud Browser. Nothing is added until you say yes.
+
+Ask your agent: "Export my CleanerPlanner customers and add them to my Mailchimp audience so I can send the price increase email."
+
+As an API endpoint: Yes. Save the customer export as an endpoint in Cotlet that returns the list as JSON, and call it from n8n or Make to refresh your Mailchimp audience.
+
+#### How do I move my customers, jobs and transactions out of CleanerPlanner to another app?
+
+Yes. CleanerPlanner's Customer, Jobs and Transactions tabs each have an Export button that downloads a CSV. With Cotlet, your agent runs all three exports and checks the customers for blank frequencies before you import elsewhere.
+
+Ask your agent: "Export my CleanerPlanner customers, jobs and transactions as CSV files and list customers with a blank frequency."
+
+As an API endpoint: Yes. Save the export as an endpoint in Cotlet that returns each tab as JSON, and call it from n8n, Make or a script when you need a fresh copy.
+
+#### How do I back up my CleanerPlanner account every week without forgetting?
+
+Yes. CleanerPlanner backs up through Settings, Account, Download account. With Cotlet, your agent downloads the file to a folder you keep and tells you its date and size.
+
+Ask your agent: "Download my CleanerPlanner account backup and tell me the date and size of the file."
+
+As an API endpoint: Yes. Save the backup as an endpoint in Cotlet and call it every Sunday from n8n, Make or Zapier to get the file and a confirmation.
+
+### Reports and tax
+
+#### Can AI prepare my quarterly MTD for Income Tax figures from CleanerPlanner?
+
+Partly. CleanerPlanner has an MTD for Income Tax tab in Reports, and you file each quarter by following its instructions. With Cotlet, your agent reads the quarter's income and expenses and lists transactions without a category. The filing stays with you.
+
+Ask your agent: "Read this quarter's income and expenses in CleanerPlanner Reports and list every transaction without a category."
+
+As an API endpoint: Yes. Save the quarterly summary as an endpoint in Cotlet and call it from n8n, Make or a script at the end of each quarter.
+
 ## Questions from CleanerPlanner users
 
 **Does CleanerPlanner have an API?**
