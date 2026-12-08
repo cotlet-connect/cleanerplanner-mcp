@@ -163,7 +163,7 @@ As an API endpoint: Yes. Save the unmatched payments list as an endpoint in Cotl
 
 #### Can AI send my customers a text from CleanerPlanner the day before we come?
 
-Partly. CleanerPlanner sends texts through its Webex SMS integration, and each text costs credits. With Cotlet, your agent builds tomorrow's list and the text from your template for you to check. Cotlet does not send texts itself. Nothing is sent until you say yes.
+Partly. CleanerPlanner sends texts through its Webex SMS integration, and each text costs credits. With Cotlet, your agent builds tomorrow's customer list every afternoon in the cloud and writes the text from your template. The sending itself runs through that SMS service, which Cotlet does not drive. Nothing is sent until you say yes.
 
 Ask your agent: "List tomorrow's CleanerPlanner customers and write the we are coming text from my template for each. Do not send."
 
