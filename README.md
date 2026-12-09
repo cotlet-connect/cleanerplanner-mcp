@@ -199,7 +199,7 @@ As an API endpoint: Yes. Save the backup as an endpoint in Cotlet and call it ev
 
 #### Can AI prepare my quarterly MTD for Income Tax figures from CleanerPlanner?
 
-Partly. CleanerPlanner has an MTD for Income Tax tab in Reports, and you file each quarter by following its instructions. With Cotlet, your agent reads the quarter's income and expenses and lists transactions without a category. The filing stays with you.
+Yes. CleanerPlanner has an MTD for Income Tax tab in Reports, and you file each quarter by following its instructions. With Cotlet, your agent reads the quarter's income and expenses, lists transactions without a category and puts the figures in a Google Sheet. An automation can repeat it each quarter. It is not tax advice. The filing stays with you.
 
 Ask your agent: "Read this quarter's income and expenses in CleanerPlanner Reports and list every transaction without a category."
 
